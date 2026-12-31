@@ -1,1 +1,0 @@
-def codes(waise_)
